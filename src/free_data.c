@@ -9,9 +9,12 @@
 #include "error.h"
 #include <stdlib.h>
 
+/* free the data malloced */
 int free_data(main_data_t *data)
 {
+    /* function argument check */
     if (!data)
-        return err_prog(PTR_ERR, "In: free_data", EPITECH_ERR);
+        return KO;
+
     return OK;
 }
